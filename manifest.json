@@ -1,40 +1,40 @@
 {
     "targets":  {
                     "kit":  {
-                                "size":  3572,
-                                "version":  "b6a18efc8fb5",
+                                "size":  2483,
+                                "version":  "b79268e5f0f9",
                                 "files":  9,
                                 "changed":  [
-                                                "HOW-TO-HOST.txt"
+                                                "AutoUpdate.ps1"
                                             ],
-                                "sha256":  "2f73828f8608fa57c87bde96195063274bfa5a28f27861b339daf73ef729d89f",
-                                "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/kit-b6a18efc8fb5.zip",
-                                "file":  "kit-b6a18efc8fb5.zip"
+                                "sha256":  "6d1d56bfa9ba93ce6c7b2ae22451774fa31cbc08737e9d2092ff86c6ed23c5ba",
+                                "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/kit-b79268e5f0f9.zip",
+                                "file":  "kit-b79268e5f0f9.zip"
                             },
                     "server":  {
-                                   "size":  8030,
-                                   "version":  "8dc48af02ad1",
+                                   "size":  2483,
+                                   "version":  "201d376d3e25",
                                    "files":  14,
                                    "changed":  [
-                                                   "README.txt"
+                                                   "AutoUpdate.ps1"
                                                ],
-                                   "sha256":  "1fac01f7e7bcd29437599159496d563931137212a5e5ca48bbafd4ccbd92d5de",
-                                   "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/server-8dc48af02ad1.zip",
-                                   "file":  "server-8dc48af02ad1.zip"
+                                   "sha256":  "6d1d56bfa9ba93ce6c7b2ae22451774fa31cbc08737e9d2092ff86c6ed23c5ba",
+                                   "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/server-201d376d3e25.zip",
+                                   "file":  "server-201d376d3e25.zip"
                                },
                     "friend":  {
-                                   "size":  1637,
-                                   "version":  "0702b234d9a1",
+                                   "size":  2483,
+                                   "version":  "b9a300cabe52",
                                    "files":  4,
                                    "changed":  [
-                                                   "HOW-TO-JOIN.txt"
+                                                   "AutoUpdate.ps1"
                                                ],
-                                   "sha256":  "0732ea5655d7414555de968ccafb5da7e79389194811683d6edc3a67e876ea9b",
-                                   "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/friend-0702b234d9a1.zip",
-                                   "file":  "friend-0702b234d9a1.zip"
+                                   "sha256":  "6d1d56bfa9ba93ce6c7b2ae22451774fa31cbc08737e9d2092ff86c6ed23c5ba",
+                                   "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/friend-b9a300cabe52.zip",
+                                   "file":  "friend-b9a300cabe52.zip"
                                }
                 },
     "schema":  1,
-    "publishedAt":  "2026-12-18 09:17",
-    "notes":  "Auto-update added: panel and friend pack now update themselves from GitHub; docs updated."
+    "publishedAt":  "2026-12-18 09:19",
+    "notes":  "Auto-update check now uses a more reliable manifest address."
 }
