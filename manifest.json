@@ -1,0 +1,40 @@
+{
+    "targets":  {
+                    "kit":  {
+                                "size":  3572,
+                                "version":  "b6a18efc8fb5",
+                                "files":  9,
+                                "changed":  [
+                                                "HOW-TO-HOST.txt"
+                                            ],
+                                "sha256":  "2f73828f8608fa57c87bde96195063274bfa5a28f27861b339daf73ef729d89f",
+                                "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/kit-b6a18efc8fb5.zip",
+                                "file":  "kit-b6a18efc8fb5.zip"
+                            },
+                    "server":  {
+                                   "size":  8030,
+                                   "version":  "8dc48af02ad1",
+                                   "files":  14,
+                                   "changed":  [
+                                                   "README.txt"
+                                               ],
+                                   "sha256":  "1fac01f7e7bcd29437599159496d563931137212a5e5ca48bbafd4ccbd92d5de",
+                                   "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/server-8dc48af02ad1.zip",
+                                   "file":  "server-8dc48af02ad1.zip"
+                               },
+                    "friend":  {
+                                   "size":  1637,
+                                   "version":  "0702b234d9a1",
+                                   "files":  4,
+                                   "changed":  [
+                                                   "HOW-TO-JOIN.txt"
+                                               ],
+                                   "sha256":  "0732ea5655d7414555de968ccafb5da7e79389194811683d6edc3a67e876ea9b",
+                                   "url":  "https://github.com/Astra123489/gtnh-updates/releases/download/updates/friend-0702b234d9a1.zip",
+                                   "file":  "friend-0702b234d9a1.zip"
+                               }
+                },
+    "schema":  1,
+    "publishedAt":  "2026-12-18 09:17",
+    "notes":  "Auto-update added: panel and friend pack now update themselves from GitHub; docs updated."
+}
